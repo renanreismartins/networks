@@ -33,7 +33,7 @@ Chapter introductions and summaries are left out: read them all, they are short.
   - 3.5 Wireless LANs (802.11) — SKIP
   - 3.6 Point-to-Point Protocol — SKIP
   - 3.7 Loopback — READ ✅ — [notes and exercises](ch03/ch03-loopback.md)
-  - 3.8 MTU and path MTU — READ
+  - 3.8 MTU and path MTU — READ ✅ — [notes and exercises](ch03/ch03-mtu.md)
   - 3.9 Tunneling basics — READ — the basis of cloud overlays and VPNs
   - 3.10 Attacks — SKIM
   - 🧪 Linux bridge, veth pairs and VLAN tags; a GRE or VXLAN tunnel between two namespaces
