@@ -29,7 +29,7 @@ Chapter introductions and summaries are left out: read them all, they are short.
 - **Chapter 3: Link Layer**
   - 3.2 Ethernet and the IEEE 802 standards — READ ✅ — frame format, MAC addresses, frame sizes — [notes and exercises](ch03/ch03-ethernet.md)
   - 3.3 Full duplex, power save, autonegotiation, flow control — SKIP
-  - 3.4 Bridges and switches — READ — MAC learning, VLANs; spanning tree as an idea only
+  - 3.4 Bridges and switches — READ ✅ — MAC learning, VLANs; spanning tree as an idea only — [notes and exercises](ch03/ch03-switches.md) (🧪 lab still to do)
   - 3.5 Wireless LANs (802.11) — SKIP
   - 3.6 Point-to-Point Protocol — SKIP
   - 3.7 Loopback — READ ✅ — [notes and exercises](ch03/ch03-loopback.md)
