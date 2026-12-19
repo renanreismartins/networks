@@ -152,6 +152,26 @@ sudo -v
 sudo tcpdump -eni en0 -c 2 icmp and host 1.1.1.1 & sleep 2; ping -c 1 1.1.1.1; wait
 ```
 
+| Command | What it does |
+|---|---|
+| `ifconfig en0` | shows the settings of the interface `en0`; `grep ether` keeps only the line with the MAC |
+| `arp -n 192.168.1.1` | shows the MAC the Mac has stored for that IP; `-n` = numbers only, no name lookup |
+| `sudo -v` | asks for your password now, so the background command doesn't have to |
+| `tcpdump` | prints frames as they pass through an interface |
+| `ping -c 1 1.1.1.1` | sends one echo request; `-c 1` = stop after 1 |
+
+The `tcpdump` parameters (`-eni en0` is `-e -n -i en0` written together):
+
+| Parameter | Meaning |
+|---|---|
+| `-e` | show the Ethernet header (MACs and EtherType) |
+| `-n` | show numbers, without looking up names |
+| `-i en0` | capture on the interface `en0` |
+| `-c 2` | stop after 2 frames |
+| `icmp and host 1.1.1.1` | filter: only ICMP packets to or from this IP |
+
+The rest runs both from one terminal: `&` puts tcpdump in the background, `sleep 2` gives it time to start, and `wait` waits for it to finish.
+
 In the echo **reply**, whose MAC and whose IP are the source?
 
 <details>
@@ -189,6 +209,8 @@ networksetup -getmacaddress en0    # the hardware address
 ifconfig en0 | grep ether          # the address in use
 ```
 
+`networksetup` reads and changes macOS network settings; `-getmacaddress en0` prints the hardware MAC of `en0`. `ifconfig` shows the one the interface is using now.
+
 Are they the same?
 
 <details>
@@ -206,6 +228,12 @@ This makes the Mac forget the router's MAC, so it has to ask again:
 sudo -v
 sudo tcpdump -eni en0 -c 2 arp and host 192.168.1.1 & sleep 2; sudo arp -d 192.168.1.1; ping -c 1 1.1.1.1; wait
 ```
+
+- `arp -d 192.168.1.1` deletes the stored MAC for that IP. It is safe: the Mac asks again as soon as it needs it.
+- `arp and host 192.168.1.1` is the tcpdump filter: only ARP frames that involve this IP.
+- `ping` gives the Mac something to send, which triggers the ARP request.
+
+The other parameters are explained in exercise 1.
 
 What are the EtherType and the destination MAC of the request and of the reply?
 
