@@ -27,7 +27,7 @@ Chapter introductions and summaries are left out: read them all, they are short.
   - 2.8 Attacks — SKIM
 
 - **Chapter 3: Link Layer**
-  - 3.2 Ethernet and the IEEE 802 standards — READ — frame format, MAC addresses, frame sizes
+  - 3.2 Ethernet and the IEEE 802 standards — READ ✅ — frame format, MAC addresses, frame sizes — [notes and exercises](ch03/ch03-ethernet.md)
   - 3.3 Full duplex, power save, autonegotiation, flow control — SKIP
   - 3.4 Bridges and switches — READ — MAC learning, VLANs; spanning tree as an idea only
   - 3.5 Wireless LANs (802.11) — SKIP

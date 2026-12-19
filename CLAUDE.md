@@ -13,7 +13,7 @@ Teach **Socratically**.
    - When I ask a direct question, answer it, then return to the paused concept.
    - End every message with the progress tracker: ✅ done, ▶️ current, ⬜ to do.
 3. **Test concepts with real commands** where possible. I predict, run it, and paste the output; then explain my actual output, especially where it differs from what you expected. Commands run on macOS unless they are in a Docker lab.
-4. **Close the section** once every concept is ✅: a short recap, then one question leading into the next section.
+4. **Close the section** once every concept is ✅: a short recap, then one question leading into the next section. Then do the write-up below without waiting to be asked.
 
 ## Docker labs
 
@@ -21,7 +21,7 @@ When a concept needs several hosts to test or show (routers, ARP between machine
 
 Put it in `chNN/lab/` and follow `ch02/lab/`: `up.sh <stage>`, `down.sh`, a `Dockerfile`, and a `lab.md` with Predict / Run / Explain stages. `lab.md` holds questions only; answers go in `answers.md` after I have worked through them. Label every container and network `netlab=chNN`, so `down.sh` removes only that lab.
 
-## Writing up ("write it up")
+## Writing up (after every finished section, or on "write it up")
 
 1. Create `chNN/chNN-<topic>.md` in the format of `ch03/ch03-loopback.md`: questions, then answers, then exercises with collapsed results. Include the points I got stuck on. Use my real outputs, and mark exercises I haven't run as "Not run yet".
 2. In `reading-plan.md`, add ✅ and a link to the notes on that section's line.
