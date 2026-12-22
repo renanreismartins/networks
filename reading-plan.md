@@ -35,7 +35,7 @@ Chapter introductions and summaries are left out: read them all, they are short.
   - 3.7 Loopback — READ ✅ — [notes and exercises](ch03/ch03-loopback.md)
   - 3.8 MTU and path MTU — READ ✅ — [notes and exercises](ch03/ch03-mtu.md)
   - 3.9 Tunneling basics — READ ✅ — the basis of cloud overlays and VPNs — [notes and exercises](ch03/ch03-tunneling.md) (🧪 lab described there, still to do)
-  - 3.10 Attacks — SKIM
+  - 3.10 Attacks — SKIM ✅ — [notes and exercises](ch03/ch03-attacks.md) (🧪 MAC flooding lab described there, still to do)
   - 🧪 Linux bridge, veth pairs and VLAN tags; a GRE or VXLAN tunnel between two namespaces
 
 - **Chapter 4: ARP**
