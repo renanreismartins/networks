@@ -38,18 +38,18 @@ Chapter introductions and summaries are left out: read them all, they are short.
   - 3.10 Attacks — SKIM ✅ — [notes and exercises](ch03/ch03-attacks.md) (🧪 MAC flooding lab described there, still to do)
   - 🧪 Linux bridge, veth pairs and VLAN tags; a GRE or VXLAN tunnel between two namespaces
 
-- **Chapter 4: ARP**
-  - 4.2 An example — READ
-  - 4.3 ARP cache — READ
-  - 4.4 ARP frame format — READ
-  - 4.5 ARP examples — READ
-  - 4.6 ARP cache timeout — READ
-  - 4.7 Proxy ARP — SKIM
-  - 4.8 Gratuitous ARP and address conflict detection — READ — how failover IPs move
-  - 4.9 The arp command — SKIM
+- **Chapter 4: ARP** ✅ — [notes and exercises](ch04/ch04-arp.md)
+  - 4.2 An example — READ ✅
+  - 4.3 ARP cache — READ ✅
+  - 4.4 ARP frame format — READ ✅
+  - 4.5 ARP examples — READ ✅
+  - 4.6 ARP cache timeout — READ ✅
+  - 4.7 Proxy ARP — SKIM ✅
+  - 4.8 Gratuitous ARP and address conflict detection — READ ✅ — how failover IPs move
+  - 4.9 The arp command — SKIM ✅
   - 4.10 Using ARP to set an embedded device's address — SKIP
-  - 4.11 Attacks — SKIM
-  - 🧪 Watch ARP in tcpdump, flush and poison the cache, move an IP between hosts
+  - 4.11 Attacks — SKIM ✅
+  - 🧪 Watch ARP in tcpdump, flush and poison the cache, move an IP between hosts (lab described in the notes, still to do)
 
 - **Chapter 5: The Internet Protocol**
   - 5.2 IPv4 and IPv6 headers — READ the IPv4 header (TTL, DSCP/ECN, checksum), SKIM IPv6
