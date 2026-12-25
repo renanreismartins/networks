@@ -52,7 +52,7 @@ Chapter introductions and summaries are left out: read them all, they are short.
   - 🧪 Watch ARP in tcpdump, flush and poison the cache, move an IP between hosts (lab described in the notes, still to do)
 
 - **Chapter 5: The Internet Protocol**
-  - 5.2 IPv4 and IPv6 headers — READ the IPv4 header (TTL, DSCP/ECN, checksum), SKIM IPv6
+  - 5.2 IPv4 and IPv6 headers — READ ✅ the IPv4 header (TTL, DSCP/ECN, checksum), SKIM IPv6 — [notes and exercises](ch05/ch05-ipv4-header.md)
   - 5.3 IPv6 extension headers — SKIP
   - 5.4 IP forwarding — READ — longest-prefix match, next hop, forwarding table
   - 5.5 Mobile IP — SKIP
