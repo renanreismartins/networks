@@ -54,7 +54,7 @@ Chapter introductions and summaries are left out: read them all, they are short.
 - **Chapter 5: The Internet Protocol**
   - 5.2 IPv4 and IPv6 headers — READ ✅ the IPv4 header (TTL, DSCP/ECN, checksum), SKIM IPv6 — [notes and exercises](ch05/ch05-ipv4-header.md)
   - 5.3 IPv6 extension headers — SKIP
-  - 5.4 IP forwarding — READ — longest-prefix match, next hop, forwarding table
+  - 5.4 IP forwarding — READ ✅ — longest-prefix match, next hop, forwarding table — [notes and exercises](ch05/ch05-ip-forwarding.md)
   - 5.5 Mobile IP — SKIP
   - 5.6 Host processing of IP datagrams — READ — strong and weak host models
   - 5.7 Attacks — SKIM
