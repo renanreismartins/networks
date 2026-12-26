@@ -240,3 +240,32 @@ Which single entry covers exactly `10.1.4.0/24`, `10.1.5.0/24`, `10.1.6.0/24` an
 Not run yet.
 
 </details>
+
+## Lab idea: static routes and a routing loop
+
+**Not built yet.** This describes a Docker lab to build in `ch05/lab/` later, following `ch02/lab/`.
+
+Four containers on three networks:
+
+```
+client ── router 1 ── router 2 ── server
+```
+
+Stage 3 of the `ch02` lab already has a single router. This one needs two, so that a next hop can be another router and a loop can form between them.
+
+| Stage | What to do | What it shows |
+|---|---|---|
+| 1. No routes | Ping the server from the client | An immediate local error: the client has no matching entry |
+| 2. Static routes | Add routes one machine at a time (`ip route add`), checking each with `ip route get` and pinging after each one | Every machine on the path needs a matching entry, and the server needs one for the way back |
+| 3. Follow the packet | Capture the same ping on all three links (`tcpdump -e`), then run `traceroute` | The MACs change on each link, the IPs don't, and the TTL drops by 1 at each router |
+| 4. Forwarding off | Turn IP forwarding off on router 1 and ping again | The routes are correct, but the packet arrives at router 1 and goes no further |
+| 5. Longest prefix | On router 1, add a `/32` route for the server with a next hop that doesn't exist | The wrong but more specific entry beats the correct `/24` |
+| 6. Loop | Make each router the other's default gateway, then ping an address that doesn't exist | The same packet bounces between them until the TTL reaches 0, and the client gets Time Exceeded |
+
+Points to check when building the lab:
+
+- Set `net.ipv4.ip_forward` explicitly on every container instead of relying on Docker's default.
+- `/proc/sys` is normally read-only inside a container, so stage 4 may need router 1 to be created again with `--sysctl net.ipv4.ip_forward=0`.
+- Reverse path filtering (`rp_filter`) can drop the looping packets in stage 6, because they come back through an unexpected interface. Turn it off on both routers.
+- Remove Docker's own default routes, as `ch02/lab/up.sh` does, or stage 1 won't fail locally.
+- The image needs `traceroute` as well as `ip`, `ping` and `tcpdump`.
