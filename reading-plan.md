@@ -57,7 +57,7 @@ Chapter introductions and summaries are left out: read them all, they are short.
   - 5.4 IP forwarding — READ ✅ — longest-prefix match, next hop, forwarding table — [notes and exercises](ch05/ch05-ip-forwarding.md) (🧪 lab described there, still to do)
   - 5.5 Mobile IP — SKIP
   - 5.6 Host processing of IP datagrams — READ ✅ — strong and weak host models — [notes and exercises](ch05/ch05-host-processing.md) (🧪 lab described there, still to do)
-  - 5.7 Attacks — SKIM
+  - 5.7 Attacks — SKIM ✅ — [notes and exercises](ch05/ch05-attacks.md)
   - 🧪 Three-namespace router lab: static routes, `ip route get`, traceroute, a deliberate routing loop
 
 ## Part 2: Making a network usable
